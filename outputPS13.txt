@@ -1,0 +1,62 @@
+============================================================
+Test case 1
+============================================================
+Source: 0 (Emergency Department)
+Destination: 5 (General Ward)
+
+OPTIMAL REFERENCE RESULT
+14 minutes
+Path: 0 → 1 → 3 → 4 → 5
+Algorithm: Dijkstra's algorithm (reference optimum)
+
+ACO RESULT - Scenario 1
+Parameters: ants=10, iterations=100, tau0=1, Q=100, alpha=1, beta=2, rho=0.5
+14 minutes
+Path: 0 → 1 → 3 → 4 → 5
+Convergence iteration: 1
+Reached optimal travel time: YES
+
+ACO RESULT - Scenario 2
+Parameters: ants=10, iterations=100, tau0=1, Q=100, alpha=2.5, beta=1, rho=0.3
+14 minutes
+Path: 0 → 1 → 2 → 3 → 4 → 5
+Convergence iteration: 4
+Reached optimal travel time: YES
+
+COMPARISON
+Algorithm     Travel time   Convergence iteration   Optimal
+Dijkstra      14            -                       -
+Scenario 1    14            1                       YES
+Scenario 2    14            4                       YES
+
+============================================================
+Test case 2
+============================================================
+Source: 0 (Emergency Department)
+Destination: 6 (Radiology Department)
+
+OPTIMAL REFERENCE RESULT
+16 minutes
+Path: 0 → 1 → 3 → 4 → 6
+Algorithm: Dijkstra's algorithm (reference optimum)
+
+ACO RESULT - Scenario 1
+Parameters: ants=10, iterations=100, tau0=1, Q=100, alpha=1, beta=2, rho=0.5
+16 minutes
+Path: 0 → 1 → 2 → 3 → 4 → 6
+Convergence iteration: 1
+Reached optimal travel time: YES
+
+ACO RESULT - Scenario 2
+Parameters: ants=10, iterations=100, tau0=1, Q=100, alpha=2.5, beta=1, rho=0.3
+16 minutes
+Path: 0 → 1 → 3 → 4 → 6
+Convergence iteration: 1
+Reached optimal travel time: YES
+
+COMPARISON
+Algorithm     Travel time   Convergence iteration   Optimal
+Dijkstra      16            -                       -
+Scenario 1    16            1                       YES
+Scenario 2    16            1                       YES
+
