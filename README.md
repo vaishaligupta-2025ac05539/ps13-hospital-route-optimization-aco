@@ -25,18 +25,6 @@ For each test case the program asks for the source and destination node ids. For
 - Test case 1: source `0`, destination `5`
 - Test case 2: source `0`, destination `6`
 
-To pass the answers in without typing:
-
-```
-printf '0\n5\n0\n6\n' | python3 ps13_aco.py
-```
-
-To use other files (input first, then output):
-
-```
-python3 ps13_aco.py myInput.txt myOutput.txt
-```
-
 Results are printed and written to `outputPS13.txt`.
 
 ## Input format
@@ -81,4 +69,3 @@ destination, and dead ends are all handled with clear messages.
 ## Notes
 
 ACO is random, so results can differ from run to run. Dijkstra gives the exact optimum
-(14 minutes for test case 1 and 16 minutes for test case 2).
